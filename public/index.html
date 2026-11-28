@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="ocean" data-mode="light" data-side="right">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b7bd8">
+<title>Dashboard Markom</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/css/styles.css">
+<link rel="stylesheet" href="/css/social-dashboard.css">
+<link rel="icon" type="image/png" sizes="any" href="/assets/img/logo.png?v=2">
+<link rel="apple-touch-icon" href="/assets/img/logo.png?v=2">
+</head>
+<body>
+<div class="loader hide" id="loader"><div class="spin"></div></div>
+
+<div class="lock" id="lock" role="dialog" aria-modal="true" aria-labelledby="lkT">
+  <div class="lk-card" id="lkCard">
+    <div class="lk-logo" id="lkLogo"></div>
+    <h2 id="lkT">Teman Baik Markom</h2>
+    <p>Masukkan kode akses untuk membuka aplikasi</p>
+    <div class="lk-f"><span id="lkIc"></span><input id="lkIn" type="password" autocomplete="current-password" placeholder="Kode akses" aria-label="Kode akses" onkeydown="if(event.key==='Enter')tryUnlock()"><button type="button" class="lk-eye" id="lkEye" onclick="lkEye()" aria-label="Tampilkan kode"></button></div>
+    <div class="lk-err" id="lkErr" role="alert"></div>
+    <label class="lk-rm"><input type="checkbox" id="lkRm" checked> Ingat di perangkat ini</label>
+    <button type="button" class="lk-go" id="lkGo" onclick="tryUnlock()">Masuk <span id="lkArr"></span></button>
+  </div>
+</div>
+
+<div class="app nav-collapsed" id="app">
+  <aside class="rail">
+    <div class="mark"><div class="logo" aria-hidden="true">CP</div><div><b id="appName">Content Planner</b><small id="ownerLbl">Plan • Create • Publish</small></div></div>
+    <nav id="rnav"></nav>
+  </aside>
+
+  <main class="main">
+    <header class="head">
+      <button class="ib nav-toggle-header" id="navToggleHeader" onclick="toggleNav()" aria-label="Toggle sidebar" title="Toggle sidebar" aria-expanded="true"></button>
+      <div class="ttl"><h1 id="tTitle"></h1><div class="sub" id="tSub"></div></div>
+      <button class="ib mob" id="modeBtnM" onclick="toggleMode()" aria-label="Ganti mode"></button>
+      <span class="hsp"></span>
+      <div class="chips desk" id="hchips"></div>
+      <button class="ib" id="bellBtn" onclick="goOverdue()" aria-label="Konten terlambat" title="Konten terlambat"></button>
+      <button class="ib desk" id="modeBtn" onclick="toggleMode()" aria-label="Ganti mode terang/gelap"></button>
+      <button class="ib" id="refBtn" onclick="reload()" aria-label="Muat ulang data" title="Muat ulang"></button>
+      <button class="ib desk" id="expBtnD" onclick="openExport()" aria-label="Export ke Sheet" title="Export ke Sheet"></button>
+      <button class="ib" id="topSetBtn" onclick="go('settings')" aria-label="Pengaturan" title="Pengaturan"></button>
+      <button class="ib mob" id="expBtnM" onclick="openExport()" aria-label="Export ke Sheet"></button>
+      <button class="profile-nav" id="profileBtn" onclick="openAccMenu(this)" aria-label="Pilih akun sosial"></button>
+    </header>
+    <section class="social-dashboard-header" id="socialDashboardHeader" aria-label="Dashboard dan filter" hidden></section>
+    <div id="demoBox"></div>
+    <section class="body" id="view"></section>
+  </main>
+</div>
+
+<nav class="bnav" id="bnav"></nav>
+<button class="fab" id="fab" onclick="toggleQuick(event)" aria-label="Aksi cepat"></button>
+<div class="pop" id="pop"></div>
+<div class="ov" id="ov" onclick="if(event.target===this)closeSheet()"><div class="sheet" id="sheet"></div></div>
+<div class="toast" id="toast"></div>
+
+<script src="/vendor/lucide.min.js" defer></script>
+<script src="/vendor/echarts.min.js" defer></script>
+<script src="/js/social-dashboard.js" defer></script>
+<script src="/js/app.js" defer></script>
+<script src="/js/app-content.js" defer></script>
+<script src="/js/app-home.js" defer></script>
+<script src="/js/app-sections.js" defer></script>
+<script src="/js/app-forms.js" defer></script>
+<script src="/js/app-actions.js" defer></script>
+<script src="/js/app-bootstrap.js" defer></script>
+</body>
+</html>
+Page 1 of 13

@@ -1,0 +1,13 @@
+{
+  "name": "content-planner",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "vercel dev",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check api/index.mjs && node --check netlify/functions/api.mjs && node --check netlify/functions/lib/google-sheets-client.mjs && node --check netlify/functions/lib/social-metrics.mjs && node --check public/js/app.js && node --check public/js/app-bootstrap.js"
+  },
+  "dependencies": {
+    "googleapis": "^189.0.0"
+  }
+}

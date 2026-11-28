@@ -1,0 +1,19 @@
+node_modules/
+.vercel/
+.netlify/
+example/
+.env
+.env.*
+!.env.example
+# Service account keys: keep them outside this repository when possible.
+# These patterns cover the default GCP key naming and files created in subfolders.
+service-account*.json
+google-credentials*.json
+**/service-account*.json
+**/*credentials*.json
+teman-baik-*.json
+Kode.js
+# Preferensi dan skill OpenCode milik lokal, bukan bagian aplikasi.
+.opencode/
+
+.vercel
